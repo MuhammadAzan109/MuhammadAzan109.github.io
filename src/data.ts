@@ -7,7 +7,7 @@ export const profile = {
   email: 'azanazam108@gmail.com',
   github: 'https://github.com/MuhammadAzan109',
   linkedin: 'https://www.linkedin.com/in/muhammad-azan-114385446/',
-  cv: 'MA_Resume.pdf',
+  cv: 'MA_Resume .pdf',
 }
 
 export const nav = ['Home', 'About', 'Experience', 'Projects', 'Skills', 'Research', 'Education', 'Contact']
